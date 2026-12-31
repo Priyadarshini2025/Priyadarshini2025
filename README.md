@@ -1,41 +1,52 @@
+<div align="center">
 
-# Hi, I'm Priyadarshini Satapathy👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff9f&height=200&section=header&text=YOUR%20NAME&fontColor=ffffff&fontSize=55" width="100%" />
 
-### EEE Student | Aspiring Software Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF9F&center=true&vCenter=true&width=600&lines=%3E+Hello%2C+World!;%3E+I+am+a+Developer;%3E+Always+learning+new+things" alt="Typing animation" />
 
-I'm an Electrical and Electronics Engineering student
-interested in software development, problem-solving,
-and emerging technologies.
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00ff9f&style=for-the-badge&label=VISITORS" alt="Profile views" />
 
-- 🎓 Pursuing B.Tech in Electrical and Electronics Engineering
-- 💻 Learning Data Structures and Algorithms
-- 🚀 Building software development projects
-- ☁️ Exploring AWS and Cloud Computing
-- 🔐 Interested in Cybersecurity and IAM
-- 📈 Continuously improving my technical skills
+</div>
 
-### 🛠️ Tech Stack
+## 💻 `whoami`
 
-- Languages: C, Python, Java (as applicable)
-- Tools: Git, GitHub, VS Code
-- Cloud: AWS (learning)
-- Core Skills: Problem Solving, DSA (learning)
+```yaml
+name: Your Name
+location: India
+role: Student / Developer
+learning: [Python, Web Development]
+goal: Build useful projects
+```
 
-### 📂 Featured Projects
+## ⚙️ Tech Stack
 
-- [Project Name 1] https://github.com/Priyadarshini2025/AWS-PROJECT.git
-  - Hands-on cloud computing project focused on exploring and implementing AWS services to build and manage cloud infrastructure, gaining practical experience in cloud deployment, configuration, and resource management.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode&theme=dark" alt="Tech stack" />
+</div>
 
-- [Project Name 2] https://github.com/Priyadarshini2025/kubernetes-manifest.git
-  - A Kubernetes project focused on defining application deployment and configuration resources using YAML manifest files, developing practical knowledge of container orchestration, declarative infrastructure, and Kubernetes resource management.
+## 📊 GitHub Stats
 
-### 📊 GitHub Activity
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
+<br />
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
+</div>
 
-Check out my repositories to see what I'm building
-and learning.
+## 🚀 Projects
 
-### 🤝 Connect With Me
+| Project | Description |
+|---|---|
+| [Project One](https://github.com/YOUR_USERNAME/project-one) | What it does |
+| [Project Two](https://github.com/YOUR_USERNAME/project-two) | What it does |
 
-- LinkedIn:
-  https://www.linkedin.com/in/priyadarshini-satapathy-5134333a2
-- GitHub: https://github.com/Priyadarshini2025
+## 📡 Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff9f)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff9f)](mailto:you@example.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9f,100:000000&height=100&section=footer" width="100%" />
+
+</div>

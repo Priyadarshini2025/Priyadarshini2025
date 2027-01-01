@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF9F&center=true&vCenter=true&width=600&lines=%3E+Hello%2C+World!;%3E+EEE+Student;%3E+Aspiring+Software+Developer" alt="Typing animation" />
 
-<img src="https://komarev.com/ghpvc/?username=Priyadarshini2025&color=00ff9f&style=for-the-badge&label=VISITORS" alt="Profile views" />
 
 </div>
 

@@ -35,7 +35,6 @@ I'm an Electrical and Electronics Engineering student interested in software dev
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Priyadarshini2025&show_icons=true&theme=chartreuse-dark&hide_border=true" alt="GitHub stats" />
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Priyadarshini2025&layout=compact&theme=chartreuse-dark&hide_border=true" alt="Top languages" />
 <br />
 <img src="https://streak-stats.demolab.com?user=Priyadarshini2025&theme=chartreuse-dark&hide_border=true" alt="GitHub streak" />
@@ -54,12 +53,6 @@ Built skills in container orchestration and declarative infrastructure.
 ### ⚡ [Smart Energy Platform](https://github.com/Priyadarshini2025/smart-energy-platform)
 A dashboard that monitors energy consumption and detects anomalies.<br>
 It also estimates energy cost to help track usage.
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=Priyadarshini2025&theme=matrix&no-frame=true&column=4&margin-w=10&margin-h=10" alt="GitHub trophies" />
-</div>
 
 ## 🤝 Connect With Me
 
